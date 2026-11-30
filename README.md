@@ -1,31 +1,29 @@
 # Hi, I'm Victoria 🩶
 
-**Software Engineering @ University of Waterloo** · ML × medical imaging
+**Software Engineering @ University of Waterloo** · ML × medical imaging · backend
 
-### Featured project
-**[Cardiac MRI Segmentation](https://github.com/VICSTIC08/cardiac-mri-segmentation)** · PyTorch, NumPy, SciPy, pytest, GitHub Actions
-- End-to-end pipeline that turns cardiac MRI into the measurements cardiologists use: ejection fraction, ventricular volumes, myocardial mass
-- 8.2M-parameter residual attention U-Net trained on the public ACDC dataset (150 patients, 5 diagnosis groups)
-- **Dice 0.94 / 0.91 / 0.90** (LV / RV / myocardium) on 50 held-out patients, within 0.02 of the 2017 ACDC challenge winner
-- LV ejection fraction mean error **2.5 points** vs. expert annotations (r = 0.988)
-- 5-model ablation: residual blocks and attention gates (+439K parameters) gave no measurable gain; the Dice loss did (+0.01 RV Dice)
-- 48 tests in CI, 23 merged pull requests, leakage-free patient-level splits, test set evaluated once
-- v2 in progress: calibrated uncertainty, deep ensembles, out-of-distribution detection and a live demo
+### Featured projects
+**[Cardiac MRI Segmentation](https://github.com/VICSTIC08/cardiac-mri-segmentation)** · PyTorch, pytest, GitHub Actions
+- Turns cardiac MRI into ejection fraction, volumes and mass. Dice **0.947 / 0.914 / 0.905** on 50 test patients, within 0.012 of the 2017 challenge winner
+- A 3-model ensemble with temperature scaling cuts calibration error from **4.4% to 0.6%** and flags its own worst scans
+
+**[Drop](https://github.com/VICSTIC08/drop)** · Python, FastAPI, PostgreSQL, Redis, Docker, AWS · [live demo](https://52-14-9-145.sslip.io)
+- Sells exactly 100 units to 1,000 buyers with **0 oversells**, even when processes are killed mid-checkout
+- Benchmarked 5 locking strategies. Per-unit rows with `SKIP LOCKED` **doubled the throughput** of row locking
 
 ### Research
-- **Radiology Research Intern, University of Calgary**: extended a U-Net to 3-class epicardial / pericardial fat segmentation on 400+ cardiac MRI scans (Dice 0.913); root-caused an augmentation bug for +0.03 Dice
-- [**Integrating sharpness overlays and deep ensembles for uncertainty signaling in clinical AI**](https://doi.org/10.36227/techrxiv.176123594.47228957/v1): solo-authored TechRxiv preprint on calibration, deep ensembles and out-of-distribution detection (360 views, 128 downloads)
-- [**Hepatitis A & HDL Cholesterol**](https://drive.google.com/file/d/1a6QpeDNEjbrXso0jkUWv0DvOnZLXj22u/view): first-author paper, Youreka Journal; regression on 4,855 NHANES participants in R (p = 0.010) · **regional champion, 3rd nationally** of ~90 teams and 400+ competitors
-- [**Van't Hoff Analysis of Fe(SCN)²⁺**](https://drive.google.com/file/d/1urw00XIk9UmA2tFzgOnq71XoJEmjlHNf/view): ΔH° and ΔS° from a Van't Hoff fit across 9 temperatures (R² = 0.973) with full uncertainty propagation
+- **Radiology Research Intern, University of Calgary**: 3-class cardiac fat segmentation on 400+ MRI scans (Dice 0.913)
+- [**Uncertainty signaling in clinical AI**](https://doi.org/10.36227/techrxiv.176123594.47228957/v1): solo-authored TechRxiv preprint (360 views, 128 downloads)
+- [**Hepatitis A & HDL cholesterol**](https://drive.google.com/file/d/1a6QpeDNEjbrXso0jkUWv0DvOnZLXj22u/view): first-author paper, **3rd nationally** of ~90 teams
 
 ### Also
-- C++ PID control for VEX Robotics on an all-girls team; tripled autonomous score
-- Only high schooler on Youreka Canada's national exec; led media across 7 cities (5,000+ followers, 200k+ views)
-- Built a 21-client ski coaching business (CSIA Level 2, $4.5k+ revenue)
-- RCM Level 8 Piano + Theory, First Class Honours with Distinction
+- C++ PID control for VEX Robotics; tripled autonomous score
+- Youreka Canada national exec, the only high schooler (200k+ views)
+- 21-client ski coaching business (CSIA Level 2)
+- RCM Level 8 piano
 
 ### my free time
 gym · reading · photography · golf · sailing
 
-**Languages:** Python · C · C++ · R · MATLAB  
+**Languages:** Python · C · C++ · SQL · TypeScript · R · MATLAB  
 **LinkedIn:** [linkedin.com/in/vicstic](https://linkedin.com/in/vicstic)
