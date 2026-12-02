@@ -17,13 +17,12 @@
 - [**Hepatitis A & HDL cholesterol**](https://drive.google.com/file/d/1a6QpeDNEjbrXso0jkUWv0DvOnZLXj22u/view): first-author paper, **3rd nationally** of ~90 teams
 
 ### Also
-- C++ PID control for VEX Robotics; tripled autonomous score
 - Youreka Canada national exec, the only high schooler (200k+ views)
 - 21-client ski coaching business (CSIA Level 2)
 - RCM Level 8 piano
 
 ### my free time
-gym · reading · photography · golf · sailing
+gym · reading · photography · golf · sailing 
 
 **Languages:** Python · C · C++ · SQL · TypeScript · R · MATLAB  
 **LinkedIn:** [linkedin.com/in/vicstic](https://linkedin.com/in/vicstic)
