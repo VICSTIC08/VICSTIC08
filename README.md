@@ -13,8 +13,8 @@
 
 ### Research
 - **Radiology Research Intern, University of Calgary**: 3-class cardiac fat segmentation on 400+ MRI scans (Dice 0.913)
-- [**Uncertainty signaling in clinical AI**](https://doi.org/10.36227/techrxiv.176123594.47228957/v1)
-- [**Hepatitis A & HDL cholesterol**](https://drive.google.com/file/d/1a6QpeDNEjbrXso0jkUWv0DvOnZLXj22u/view)
+- [**Uncertainty signaling in clinical AI**](https://doi.org/10.36227/techrxiv.176123594.47228957/v1) (solo author)
+- [**Hepatitis A & HDL cholesterol**](https://drive.google.com/file/d/1a6QpeDNEjbrXso0jkUWv0DvOnZLXj22u/view) (first author)
 
 ### Also
 - Youreka Canada national exec
