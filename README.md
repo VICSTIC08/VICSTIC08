@@ -21,7 +21,7 @@
 - 21-client ski coaching business
 - RCM Level 8 piano, CSIA Level 2, CANSAIL Level 4
 
-### my free time
+### Hobbies
 gym, reading, photography, golf, hiking 
 
 **LinkedIn:** [linkedin.com/in/vicstic](https://linkedin.com/in/vicstic)
