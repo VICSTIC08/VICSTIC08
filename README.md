@@ -4,8 +4,8 @@
 
 ### Featured projects
 **[Cardiac MRI Segmentation](https://github.com/VICSTIC08/cardiac-mri-segmentation)** · PyTorch, U-Net, deep ensembles, temperature scaling, OOD detection
-- Built a U-Net pipeline on a laptop that reads cardiac MRI and measures ejection fraction within **2.3 points** of cardiologists, with a 3-model ensemble landing within 0.012 Dice of the 2017 challenge winner
-- A 3-model deep ensemble with temperature scaling cuts ECE from **4.4% to 0.6%**, entropy-based uncertainty ranks scans by true error (Spearman 0.70), and OOD detection catches noisy and blurred scans (AUROC up to 0.97)
+- End to end U-Net pipeline that reads cardiac MRI and measures ejection fraction within 2.3 points of cardiologists. Lands within 0.012 Dice of the segmentation challenge winner
+- A 3-model deep ensemble with temperature scaling cuts ECE from 4.4% to 0.6%, entropy-based uncertainty ranks scans by true error (Spearman 0.70), and OOD detection catches noisy and blurred scans (AUROC up to 0.97)
 
 **[Drop](https://github.com/VICSTIC08/drop)** · Python, FastAPI, PostgreSQL, Redis, k6, Docker, AWS 
 - Load-tested 5 concurrency controls with k6. Per-unit rows with SKIP LOCKED doubled the throughput of row locking at 1/4 the p99
