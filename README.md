@@ -1,6 +1,6 @@
 # Hi, I'm Victoria 🩶
 
-**Software Engineering @ University of Waterloo** · ML × medical imaging · backend
+**Software Engineering @ University of Waterloo**
 
 ### Featured projects
 **[Cardiac MRI Segmentation](https://github.com/VICSTIC08/cardiac-mri-segmentation)** · PyTorch, pytest, GitHub Actions
@@ -13,16 +13,15 @@
 
 ### Research
 - **Radiology Research Intern, University of Calgary**: 3-class cardiac fat segmentation on 400+ MRI scans (Dice 0.913)
-- [**Uncertainty signaling in clinical AI**](https://doi.org/10.36227/techrxiv.176123594.47228957/v1): solo-authored TechRxiv preprint (360 views, 128 downloads)
-- [**Hepatitis A & HDL cholesterol**](https://drive.google.com/file/d/1a6QpeDNEjbrXso0jkUWv0DvOnZLXj22u/view): first-author paper, **3rd nationally** of ~90 teams
+- [**Uncertainty signaling in clinical AI**](https://doi.org/10.36227/techrxiv.176123594.47228957/v1)
+- [**Hepatitis A & HDL cholesterol**](https://drive.google.com/file/d/1a6QpeDNEjbrXso0jkUWv0DvOnZLXj22u/view)
 
 ### Also
-- Youreka Canada national exec, the only high schooler (200k+ views)
-- 21-client ski coaching business (CSIA Level 2)
-- RCM Level 8 piano
+- Youreka Canada national exec
+- 21-client ski coaching business
+- RCM Level 8 piano, CSIA Level 2, CANSAIL Level 4
 
 ### my free time
-gym · reading · photography · golf · sailing 
+gym, reading, photography, golf, hiking 
 
-**Languages:** Python · C · C++ · SQL · TypeScript · R · MATLAB  
 **LinkedIn:** [linkedin.com/in/vicstic](https://linkedin.com/in/vicstic)
