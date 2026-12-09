@@ -14,7 +14,7 @@
 ### Research
 - **Radiology Research Intern, University of Calgary**: 3-class cardiac fat segmentation on 400+ MRI scans (Dice 0.913)
 - [**Epistemic Signaling Failures in Clinical AI**](https://doi.org/10.36227/techrxiv.176123594.47228957/v1) (solo author)
-- [**When Infection Leaves an Imprint: Long-Term Impacts of Past HAV Infections on HDL-Cholesterol Levels**](https://drive.google.com/file/d/1a6QpeDNEjbrXso0jkUWv0DvOnZLXj22u/view) (first author)
+- [**Long-Term Lipid Signatures of Hepatitis A Infection**](https://drive.google.com/file/d/1a6QpeDNEjbrXso0jkUWv0DvOnZLXj22u/view) (first author)
 
 ### Also
 - Youreka Canada national exec
