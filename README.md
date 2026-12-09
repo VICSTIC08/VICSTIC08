@@ -3,11 +3,11 @@
 **Software Engineering @ University of Waterloo**
 
 ### Featured projects
-**[Cardiac MRI Segmentation](https://github.com/VICSTIC08/cardiac-mri-segmentation)** · PyTorch, pytest, GitHub Actions
+**[Cardiac MRI Segmentation](https://github.com/VICSTIC08/cardiac-mri-segmentation)** · PyTorch, U-Net, deep ensembles, temperature scaling, OOD detection
 - Turns cardiac MRI into ejection fraction, volumes and mass. Dice **0.947 / 0.914 / 0.905** on 50 test patients, within 0.012 of the 2017 challenge winner
 - A 3-model ensemble with temperature scaling cuts calibration error from **4.4% to 0.6%** and flags its own worst scans
 
-**[Drop](https://github.com/VICSTIC08/drop)** · Python, FastAPI, PostgreSQL, Redis, Docker, AWS · [live demo](https://52-14-9-145.sslip.io)
+**[Drop](https://github.com/VICSTIC08/drop)** · Python, FastAPI, PostgreSQL, Redis, k6, Docker, AWS · [live demo](https://52-14-9-145.sslip.io)
 - Sells exactly 100 units to 1,000 buyers with **0 oversells**, even when processes are killed mid-checkout
 - Benchmarked 5 locking strategies. Per-unit rows with `SKIP LOCKED` **doubled the throughput** of row locking
 
