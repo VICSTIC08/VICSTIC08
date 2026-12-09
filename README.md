@@ -8,8 +8,8 @@
 - A 3-model deep ensemble with temperature scaling cuts ECE from 4.4% to 0.6%, uncertainty ranks scans by true error (Spearman 0.70), and OOD detection flags corrupted scans (AUROC up to 0.97)
 
 **[Drop](https://github.com/VICSTIC08/drop)** · Python, FastAPI, PostgreSQL, Redis, k6, Docker, AWS 
-- Load-tested 5 concurrency controls with k6. Per-unit rows with SKIP LOCKED doubled the throughput of row locking at 1/4 the p99
-- Made checkout crash-safe with idempotency keys and a Postgres job queue with retries and backoff
+- Load-tested 5 concurrency controls with k6 (row locks, conditional UPDATE, Redis Lua, per-unit rows). Per-unit rows with SKIP LOCKED doubled the throughput of row locking at 1/4 the p99
+- Made checkout crash-safe with idempotency keys and a Postgres job queue with retries and backoff, added a Redis waiting room to rate-limit buyers, and deployed it on AWS
 
 ### Research
 - **Radiology Research Intern, University of Calgary**: 3-class cardiac fat segmentation on 400+ MRI scans (Dice 0.913)
