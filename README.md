@@ -24,5 +24,7 @@
 ### Hobbies
 gym, reading, photography, golf, hiking 
 
+
 **LinkedIn:** [linkedin.com/in/vicstic](https://linkedin.com/in/vicstic)
+
 <img src="https://komarev.com/ghpvc/?username=VICSTIC08" width="1" height="1" alt="">
